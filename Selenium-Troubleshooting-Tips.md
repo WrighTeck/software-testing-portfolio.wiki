@@ -12,8 +12,6 @@
 Note: For every Java project, Selenium jars must be imported. They are located in the External Libraries of the Java project.
 ***
 
-***
-
 ## Setting up a project in Eclipse with Maven and TestNG using Java
 
 If you do not have **TestNG for Eclipse** installed on Version: 2022-06 (4.24.0) of Eclipse, you will get an error after setting up testNG dependencies in the pom.xml file. You will need to install **TestNG for Eclipse** to clear this error. Also, you will not see testNG in the wizard when working on a Maven project if it is not installed. 
@@ -37,14 +35,10 @@ In Eclipse, it is possible that when you copy the chromedriver file into the "/s
 The terminal command for making chromedriver an executable file will look similar to the following:-
 > chmod +x /Users/user/eclipse-workspace/chapter1/src/test/resources/drivers/chromedriver
 ***
-~~~~
-
 `Gundecha, Unmesh; Cocchiaro, Carl. Learn Selenium: Build data-driven test frameworks for mobile and web applications with Selenium Web Driver 3 (p. 13). Packt Publishing. Kindle Edition.`
 ***
 
-
-***
-### Tips for WebElements 
+## Tips for WebElements 
 
 In Firefox v.102.0.1, the **Inspector** option allows you to inspect WebElements, such as the 'Email Address' field. To do this right-click inside the input field or button and then select **Inspector**. This will enable the **Inspector**.
 ***
